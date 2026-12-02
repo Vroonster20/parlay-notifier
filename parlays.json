@@ -1980,7 +1980,7 @@
   {
     "date": "2026-11-30",
     "sport": "basketball_nba",
-    "status": "pending",
+    "status": "lost",
     "legs": [
       {
         "event_id": "162f2ba4faa79fcb40684730850ad756",
@@ -1989,7 +1989,7 @@
         "opponent": "Washington Wizards",
         "price": -162.0,
         "commence_time": "2026-12-01T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
@@ -1998,7 +1998,7 @@
         "opponent": "Brooklyn Nets",
         "price": -338.0,
         "commence_time": "2026-12-01T00:40:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
@@ -2007,7 +2007,7 @@
         "opponent": "Los Angeles Lakers",
         "price": -214.0,
         "commence_time": "2026-12-01T00:40:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "8d7d3f1801bfae92801ef12a01683623",
@@ -2016,6 +2016,49 @@
         "opponent": "Milwaukee Bucks",
         "price": -371.0,
         "commence_time": "2026-12-01T01:10:00+00:00",
+        "result": "loss"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "sport": "basketball_nba",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+        "sport": "basketball_nba",
+        "team": "Detroit Pistons",
+        "opponent": "Memphis Grizzlies",
+        "price": -272.0,
+        "commence_time": "2026-12-03T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+        "sport": "basketball_nba",
+        "team": "Los Angeles Lakers",
+        "opponent": "New Orleans Pelicans",
+        "price": -396.0,
+        "commence_time": "2026-12-03T01:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "4e780cd917acc3de4a557ee4e415de25",
+        "sport": "basketball_nba",
+        "team": "New York Knicks",
+        "opponent": "Milwaukee Bucks",
+        "price": -332.0,
+        "commence_time": "2026-12-03T01:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+        "sport": "basketball_nba",
+        "team": "Phoenix Suns",
+        "opponent": "Sacramento Kings",
+        "price": -429.0,
+        "commence_time": "2026-12-03T02:10:00+00:00",
         "result": "pending"
       }
     ]

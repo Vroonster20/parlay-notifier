@@ -2023,7 +2023,7 @@
   {
     "date": "2026-12-02",
     "sport": "basketball_nba",
-    "status": "pending",
+    "status": "lost",
     "legs": [
       {
         "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
@@ -2032,7 +2032,7 @@
         "opponent": "Memphis Grizzlies",
         "price": -272.0,
         "commence_time": "2026-12-03T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
@@ -2041,7 +2041,7 @@
         "opponent": "New Orleans Pelicans",
         "price": -396.0,
         "commence_time": "2026-12-03T01:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "4e780cd917acc3de4a557ee4e415de25",
@@ -2050,7 +2050,7 @@
         "opponent": "Milwaukee Bucks",
         "price": -332.0,
         "commence_time": "2026-12-03T01:10:00+00:00",
-        "result": "pending"
+        "result": "loss"
       },
       {
         "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
@@ -2059,6 +2059,49 @@
         "opponent": "Sacramento Kings",
         "price": -429.0,
         "commence_time": "2026-12-03T02:10:00+00:00",
+        "result": "win"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "sport": "icehockey_nhl",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "74a492badcfb5a143c15071563f351b9",
+        "sport": "icehockey_nhl",
+        "team": "Carolina Hurricanes",
+        "opponent": "Columbus Blue Jackets",
+        "price": -315.0,
+        "commence_time": "2026-12-04T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "3c9c12dd09fa11bfd64e53f0d52dcb58",
+        "sport": "icehockey_nhl",
+        "team": "Nashville Predators",
+        "opponent": "Chicago Blackhawks",
+        "price": -221.0,
+        "commence_time": "2026-12-04T01:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "f4c392afa60ccead6063cc2a8f466541",
+        "sport": "icehockey_nhl",
+        "team": "Dallas Stars",
+        "opponent": "Seattle Kraken",
+        "price": -192.0,
+        "commence_time": "2026-12-04T03:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "886cd34ea2a2246465c928c58db9bf31",
+        "sport": "icehockey_nhl",
+        "team": "Vegas Golden Knights",
+        "opponent": "Utah Mammoth",
+        "price": -182.0,
+        "commence_time": "2026-12-04T03:10:00+00:00",
         "result": "pending"
       }
     ]

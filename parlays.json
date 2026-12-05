@@ -2109,7 +2109,7 @@
   {
     "date": "2026-12-04",
     "sport": "icehockey_nhl",
-    "status": "pending",
+    "status": "lost",
     "legs": [
       {
         "event_id": "218a62ec819ad6431dd5dc200d9159ff",
@@ -2118,7 +2118,7 @@
         "opponent": "San Jose Sharks",
         "price": -161.0,
         "commence_time": "2026-12-05T00:10:00+00:00",
-        "result": "pending"
+        "result": "loss"
       },
       {
         "event_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
@@ -2127,7 +2127,7 @@
         "opponent": "Chicago Blackhawks",
         "price": -283.0,
         "commence_time": "2026-12-05T01:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "5752b61ba32837f68f50dbf83aee464f",
@@ -2136,7 +2136,7 @@
         "opponent": "Vancouver Canucks",
         "price": -198.0,
         "commence_time": "2026-12-05T02:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "e3f669dd03b3990212177a5202480869",
@@ -2145,6 +2145,49 @@
         "opponent": "Seattle Kraken",
         "price": -197.0,
         "commence_time": "2026-12-05T03:10:00+00:00",
+        "result": "win"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "sport": "icehockey_nhl",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "67ab241d8f91e2f712554f3b544ebd0b",
+        "sport": "icehockey_nhl",
+        "team": "Washington Capitals",
+        "opponent": "Calgary Flames",
+        "price": -161.0,
+        "commence_time": "2026-12-05T20:40:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
+        "sport": "icehockey_nhl",
+        "team": "Carolina Hurricanes",
+        "opponent": "Toronto Maple Leafs",
+        "price": -273.0,
+        "commence_time": "2026-12-06T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+        "sport": "icehockey_nhl",
+        "team": "Minnesota Wild",
+        "opponent": "Philadelphia Flyers",
+        "price": -198.0,
+        "commence_time": "2026-12-06T01:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "1b08f39f06abe1bee984e48e7724214d",
+        "sport": "icehockey_nhl",
+        "team": "Dallas Stars",
+        "opponent": "Vancouver Canucks",
+        "price": -360.0,
+        "commence_time": "2026-12-06T03:10:00+00:00",
         "result": "pending"
       }
     ]

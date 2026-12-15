@@ -2406,5 +2406,48 @@
         "result": "loss"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "sport": "icehockey_nhl",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "604c77befce2ad3d059baeb4e53a3f6a",
+        "sport": "icehockey_nhl",
+        "team": "Carolina Hurricanes",
+        "opponent": "Columbus Blue Jackets",
+        "price": -251.0,
+        "commence_time": "2026-12-16T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "163f3d9c74e7bf5c3fdb08bbd93ce315",
+        "sport": "icehockey_nhl",
+        "team": "New Jersey Devils",
+        "opponent": "New York Rangers",
+        "price": -225.0,
+        "commence_time": "2026-12-16T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "130069486e99bdf2dc3c88b92df01ba3",
+        "sport": "icehockey_nhl",
+        "team": "Minnesota Wild",
+        "opponent": "Toronto Maple Leafs",
+        "price": -188.0,
+        "commence_time": "2026-12-16T01:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "7420ee046067516712007d7236f11e93",
+        "sport": "icehockey_nhl",
+        "team": "Nashville Predators",
+        "opponent": "Seattle Kraken",
+        "price": -203.0,
+        "commence_time": "2026-12-16T01:10:00+00:00",
+        "result": "pending"
+      }
+    ]
   }
 ]

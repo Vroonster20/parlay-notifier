@@ -2926,7 +2926,7 @@
   {
     "date": "2026-12-22",
     "sport": "icehockey_nhl",
-    "status": "pending",
+    "status": "lost",
     "legs": [
       {
         "event_id": "ef50e8971b9ce8ebd505fdb998876cb6",
@@ -2935,7 +2935,7 @@
         "opponent": "Columbus Blue Jackets",
         "price": -165.0,
         "commence_time": "2026-12-23T00:11:00+00:00",
-        "result": "pending"
+        "result": "loss"
       },
       {
         "event_id": "a535413087830f38978dedf89f43dde3",
@@ -2944,7 +2944,7 @@
         "opponent": "St Louis Blues",
         "price": -225.0,
         "commence_time": "2026-12-23T00:12:00+00:00",
-        "result": "pending"
+        "result": "loss"
       },
       {
         "event_id": "9fb25b074fb99a8d35adca47db348e82",
@@ -2953,7 +2953,7 @@
         "opponent": "Los Angeles Kings",
         "price": -195.0,
         "commence_time": "2026-12-23T01:08:00+00:00",
-        "result": "pending"
+        "result": "loss"
       },
       {
         "event_id": "e9ce4a9543be82d7b4c60684864c9133",
@@ -2962,6 +2962,49 @@
         "opponent": "Calgary Flames",
         "price": -233.0,
         "commence_time": "2026-12-23T01:10:00+00:00",
+        "result": "win"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "sport": "basketball_nba",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+        "sport": "basketball_nba",
+        "team": "Cleveland Cavaliers",
+        "opponent": "Washington Wizards",
+        "price": -295.0,
+        "commence_time": "2026-12-24T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "69f628aec5d6e8c8d01f3ed078188c6e",
+        "sport": "basketball_nba",
+        "team": "Boston Celtics",
+        "opponent": "Portland Trail Blazers",
+        "price": -453.0,
+        "commence_time": "2026-12-24T00:40:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "affeb76a197c29ca2f630ff87615cc1b",
+        "sport": "basketball_nba",
+        "team": "Miami Heat",
+        "opponent": "Chicago Bulls",
+        "price": -349.0,
+        "commence_time": "2026-12-24T00:40:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "a215e7359254ae74596ad8c6867202ab",
+        "sport": "basketball_nba",
+        "team": "Minnesota Timberwolves",
+        "opponent": "Milwaukee Bucks",
+        "price": -426.0,
+        "commence_time": "2026-12-24T01:10:00+00:00",
         "result": "pending"
       }
     ]

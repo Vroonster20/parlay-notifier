@@ -2969,7 +2969,7 @@
   {
     "date": "2026-12-23",
     "sport": "basketball_nba",
-    "status": "pending",
+    "status": "lost",
     "legs": [
       {
         "event_id": "eb98535bebbe883e46240dc1f45a5edb",
@@ -2978,7 +2978,7 @@
         "opponent": "Washington Wizards",
         "price": -295.0,
         "commence_time": "2026-12-24T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "69f628aec5d6e8c8d01f3ed078188c6e",
@@ -2987,7 +2987,7 @@
         "opponent": "Portland Trail Blazers",
         "price": -453.0,
         "commence_time": "2026-12-24T00:40:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "affeb76a197c29ca2f630ff87615cc1b",
@@ -2996,7 +2996,7 @@
         "opponent": "Chicago Bulls",
         "price": -349.0,
         "commence_time": "2026-12-24T00:40:00+00:00",
-        "result": "pending"
+        "result": "loss"
       },
       {
         "event_id": "a215e7359254ae74596ad8c6867202ab",
@@ -3005,7 +3005,7 @@
         "opponent": "Milwaukee Bucks",
         "price": -426.0,
         "commence_time": "2026-12-24T01:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       }
     ]
   }

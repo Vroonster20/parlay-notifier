@@ -3008,5 +3008,48 @@
         "result": "win"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "sport": "basketball_nba",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+        "sport": "basketball_nba",
+        "team": "San Antonio Spurs",
+        "opponent": "New York Knicks",
+        "price": -189.0,
+        "commence_time": "2026-12-25T17:00:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "d60e7fc0690e4dff121a086395e24de4",
+        "sport": "basketball_nba",
+        "team": "Boston Celtics",
+        "opponent": "Miami Heat",
+        "price": -228.0,
+        "commence_time": "2026-12-25T19:30:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+        "sport": "basketball_nba",
+        "team": "Minnesota Timberwolves",
+        "opponent": "Oklahoma City Thunder",
+        "price": -184.0,
+        "commence_time": "2026-12-26T01:00:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "85a2379bc49135f2759709e55af0c4c6",
+        "sport": "basketball_nba",
+        "team": "Denver Nuggets",
+        "opponent": "Golden State Warriors",
+        "price": -193.0,
+        "commence_time": "2026-12-26T03:30:00+00:00",
+        "result": "pending"
+      }
+    ]
   }
 ]

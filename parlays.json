@@ -3399,7 +3399,7 @@
   {
     "date": "2026-12-29",
     "sport": "basketball_nba",
-    "status": "pending",
+    "status": "won",
     "legs": [
       {
         "event_id": "4e44986e2a5932d1265491ca01915564",
@@ -3408,7 +3408,7 @@
         "opponent": "Chicago Bulls",
         "price": -215.0,
         "commence_time": "2026-12-30T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "0282962cfa784857a9b7ca32edb5a172",
@@ -3417,7 +3417,7 @@
         "opponent": "Los Angeles Clippers",
         "price": -306.0,
         "commence_time": "2026-12-30T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "aac71b496263ce2637259cbac589d7bd",
@@ -3426,7 +3426,7 @@
         "opponent": "Brooklyn Nets",
         "price": -335.0,
         "commence_time": "2026-12-30T03:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "c8bd3a929fd86a39fe412323fdc811af",
@@ -3435,14 +3435,14 @@
         "opponent": "Sacramento Kings",
         "price": -389.0,
         "commence_time": "2026-12-30T03:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       }
     ]
   },
   {
     "date": "2026-12-29",
     "sport": "icehockey_nhl",
-    "status": "pending",
+    "status": "won",
     "legs": [
       {
         "event_id": "798ea98ccb0a87fbaea66490a44c118d",
@@ -3451,7 +3451,7 @@
         "opponent": "Pittsburgh Penguins",
         "price": -227.0,
         "commence_time": "2026-12-30T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "1aeb9d5e195d1cea9881837f6ec2f450",
@@ -3460,7 +3460,7 @@
         "opponent": "Detroit Red Wings",
         "price": -153.0,
         "commence_time": "2026-12-30T00:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "9f1c73bed52bcba35c3f83212e78f3e5",
@@ -3469,7 +3469,7 @@
         "opponent": "Chicago Blackhawks",
         "price": -172.0,
         "commence_time": "2026-12-30T01:10:00+00:00",
-        "result": "pending"
+        "result": "win"
       },
       {
         "event_id": "3082078e6a56568eb27e7a87b641c9da",
@@ -3478,6 +3478,92 @@
         "opponent": "St Louis Blues",
         "price": -210.0,
         "commence_time": "2026-12-30T02:10:00+00:00",
+        "result": "win"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "sport": "icehockey_nhl",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "82accebb69088402498766087ab25628",
+        "sport": "icehockey_nhl",
+        "team": "Washington Capitals",
+        "opponent": "New York Islanders",
+        "price": -143.0,
+        "commence_time": "2026-12-30T21:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
+        "sport": "icehockey_nhl",
+        "team": "Florida Panthers",
+        "opponent": "Buffalo Sabres",
+        "price": -167.0,
+        "commence_time": "2026-12-31T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "52c5f49ae1d74d56519ccc29c09e94ce",
+        "sport": "icehockey_nhl",
+        "team": "Edmonton Oilers",
+        "opponent": "Boston Bruins",
+        "price": -134.0,
+        "commence_time": "2026-12-31T00:40:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "a0fd3f9821500a51ecf57afc386f6547",
+        "sport": "icehockey_nhl",
+        "team": "Los Angeles Kings",
+        "opponent": "Toronto Maple Leafs",
+        "price": -161.0,
+        "commence_time": "2026-12-31T03:10:00+00:00",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "sport": "basketball_nba",
+    "status": "pending",
+    "legs": [
+      {
+        "event_id": "9a72878e17a23550f37b45ef493181a6",
+        "sport": "basketball_nba",
+        "team": "Detroit Pistons",
+        "opponent": "New Orleans Pelicans",
+        "price": -371.0,
+        "commence_time": "2026-12-31T00:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "4e10de9a396f152d6bb6b718c7a30d2f",
+        "sport": "basketball_nba",
+        "team": "Toronto Raptors",
+        "opponent": "Washington Wizards",
+        "price": -302.0,
+        "commence_time": "2026-12-31T00:40:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "3a1916abebfd93832e2e4509c09135a8",
+        "sport": "basketball_nba",
+        "team": "New York Knicks",
+        "opponent": "Utah Jazz",
+        "price": -205.0,
+        "commence_time": "2026-12-31T02:10:00+00:00",
+        "result": "pending"
+      },
+      {
+        "event_id": "9391e1cfef8d16e9f36568a37301f825",
+        "sport": "basketball_nba",
+        "team": "Houston Rockets",
+        "opponent": "Golden State Warriors",
+        "price": -312.0,
+        "commence_time": "2026-12-31T03:10:00+00:00",
         "result": "pending"
       }
     ]
